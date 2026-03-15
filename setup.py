@@ -28,6 +28,8 @@ setup(
             'edhitha_listener = edhitha_ros.edhitha_listener:main',
             'edhitha_service_server = edhitha_ros.edhitha_service_server:main',
             'edhitha_service_client = edhitha_ros.edhitha_service_client:main',
-        ],
+            'edhitha_drone_controller = edhitha_ros.edhitha_drone_controller:main',
+   
+     ],
     },
 )
